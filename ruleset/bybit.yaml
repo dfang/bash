@@ -1,0 +1,7 @@
+# NAME: For bybit
+payload:
+  - DOMAIN-SUFFIX,bybit.biz
+  - DOMAIN-SUFFIX,bybit.com
+  - DOMAIN-SUFFIX,byd3c3.com
+  - DOMAIN-SUFFIX,bybdc6.com
+  - DOMAIN-KEYWORD,bybit
