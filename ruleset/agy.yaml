@@ -1,0 +1,11 @@
+# NAME: For Antigravity
+payload:
+  - DOMAIN-SUFFIX,generativelanguage.googleapis.com
+  - DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com
+  - DOMAIN-SUFFIX,antigravity-unleash.goog
+  - DOMAIN-SUFFIX,antigravity.google
+  - DOMAIN-SUFFIX,googleapis.com
+  - DOMAIN-SUFFIX,googleusercontent.com
+  - DOMAIN-KEYWORD,google
+  - DOMAIN-KEYWORD,goog
+  - PROCESS-NAME,agy
