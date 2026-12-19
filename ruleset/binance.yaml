@@ -1,4 +1,5 @@
 # NAME: For binance app
 payload:
   - DOMAIN-SUFFIX,binance.com
+  - DOMAIN-SUFFIX,bin.bnbstatic.com
   - DOMAIN-KEYWORD,binance
