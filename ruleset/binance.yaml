@@ -2,4 +2,5 @@
 payload:
   - DOMAIN-SUFFIX,binance.com
   - DOMAIN-SUFFIX,bin.bnbstatic.com
+  - DOMAIN-SUFFIX,static.bscdnweb.com
   - DOMAIN-KEYWORD,binance
